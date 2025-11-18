@@ -27,7 +27,7 @@ A modular **BNS-focused multi-agent system** that combines document retrieval, S
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
